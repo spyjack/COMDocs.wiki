@@ -32,3 +32,9 @@ debugDisplay - _`Text`_
 presetLoader - _`PresetLoader`_
 
 transitioner - _`LevelTransitioner`_
+
+***
+### Properties
+
+Generator - `Get` - Returns active static instance of _LevelGenInstance_
+

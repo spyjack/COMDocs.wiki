@@ -38,3 +38,21 @@ transitioner - _`LevelTransitioner`_
 
 Generator - `Get` - Returns active static instance of _LevelGenInstance_
 
+Level - `Get` - Returns current values of _lvl_
+
+IsGenerating - `Get` - Returns `bool` of _levelIsGenerating_
+
+***
+### Functions
+
+`public` CreateNewLevelData(`GenerationDefinition` __genData_,`LevelDifficultyData` __difficulty_):
+ > Starts `CreateNewLevelDataRoutine` coroutine using __genData_ and __difficulty_ as input
+
+`public`, `Vector2int` PercentToWorldCoords(`Vector2` __percentCoords_,`LevelData` __level_):
+ > Returns `Vector2int` rounded position of the level based on the percentage of the level used as the X and Y coordinates of __percentCoords_
+
+`public`, `string` DebugLevelToPrint(`LevelData` __lvl_):
+ > Prints base layer of tiles and object layer in a grid of text using the tile or objects ID
+
+
+

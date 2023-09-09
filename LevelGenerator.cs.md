@@ -1,4 +1,4 @@
-# LevelGenerator.cs
+# [LevelGenerator.cs](https://github.com/spyjack/COMDocs/blob/main/LevelGenerator.cs)
 Public Class LevelGenerator
 
 Inherits : [MonoBehavior](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)

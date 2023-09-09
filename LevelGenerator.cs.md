@@ -55,7 +55,9 @@ IsGenerating - `Get` - Returns `bool` of _levelIsGenerating_
  > Prints base layer of tiles and object layer in a grid of text using the tile or objects ID
 
 `IEnumerator` CreateNewLevelDataRoutine(`GenerationDefinition` __genData_,`LevelDifficultyData` __difficulty_):
- > Begins level generation process, turning _levelIsGenerating_ to true until finished.
+ > Begins level generation process, turning _levelIsGenerating_ to true until finished. Activates `GenerateFields`, `GenerateWaterSystemsData`, `GenerateRoadData`, `GenerateVegetation`, `GenerateSceneryChunks`, `GeneratePresetSceneryChunks`, and `GenerateObjectiveSceneryChunks` in that order.
 
+`LevelData` SetUpLevelData(`GenerationDefinition` __genData_,`LevelDifficultyData` __difficulty_):
+ > 
 
 

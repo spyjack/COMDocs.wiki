@@ -54,5 +54,8 @@ IsGenerating - `Get` - Returns `bool` of _levelIsGenerating_
 `public`, `string` DebugLevelToPrint(`LevelData` __lvl_):
  > Prints base layer of tiles and object layer in a grid of text using the tile or objects ID
 
+`IEnumerator` CreateNewLevelDataRoutine(`GenerationDefinition` __genData_,`LevelDifficultyData` __difficulty_):
+ > Begins level generation process, turning _levelIsGenerating_ to true until finished.
+
 
 

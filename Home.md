@@ -1,6 +1,6 @@
 Welcome to the COMDocs wiki!
 
-[Read the LevelGenerator.cs documentation here](https://github.com/spyjack/COMDocs.wiki.git)
+[Read the LevelGenerator.cs documentation here](https://github.com/spyjack/COMDocs/wiki/LevelGenerator.cs)
 
 _or_
 
